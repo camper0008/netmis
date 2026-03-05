@@ -1,0 +1,10 @@
+[package]
+name = "netmis"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "nc"
+path = "src/main.rs"
+
+[dependencies]
